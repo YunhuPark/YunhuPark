@@ -3,8 +3,7 @@
 **AI Engineer (신입)** — 불확실한 AI 결과를 검증 가능한 시스템으로 바꿉니다  
 [Portfolio](https://park-yunhu-portfolio.vercel.app) · [byunhu35@gmail.com](mailto:byunhu35@gmail.com)
 
-모르는 금액은 모른다고 보여주고, 근거 없는 문장은 빼고, 위험한 코드는 사람이 승인해야 합쳐지게 만들었습니다.  
-Google Play 앱과 npm 오픈소스도 직접 만들어 배포했습니다.
+LLM Agent·RAG부터 실제 서비스 배포까지 직접 만듭니다. **Topic AI**에서는 검색 순위와 문서 권한을, **DevOrch**에서는 사람의 승인 단계를, **회부심**에서는 미확인 금액의 표시 규칙을 검증했습니다. 모델이 그럴듯하게 답하는 데서 멈추지 않고, 틀릴 수 있는 조건을 먼저 찾아 제품 규칙으로 고정합니다.
 
 `LLM Agent` `MCP` `RAG` `근거 검증` `평가·측정` `Python` `FastAPI` `TypeScript` `Next.js`
 
