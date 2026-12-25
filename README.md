@@ -1,7 +1,9 @@
 ## 박윤후 · Park Yunhu <sub><img src="./cat-v2.svg?v=2" width="67" /></sub>
 
 **AI Engineer (신입)** — 불확실한 AI 결과를 검증 가능한 시스템으로 바꿉니다  
-2027.02 졸업예정 · [Portfolio](https://park-yunhu-portfolio.vercel.app) · [byunhu35@gmail.com](mailto:byunhu35@gmail.com)
+[Portfolio](https://park-yunhu-portfolio.vercel.app) · [byunhu35@gmail.com](mailto:byunhu35@gmail.com)
+
+LLM Agent·RAG부터 실제 서비스 배포까지 직접 만듭니다. 모델이 그럴듯하게 답하는 데서 멈추지 않고, 틀릴 수 있는 조건을 먼저 찾아 제품 규칙으로 고정합니다.
 
 `LLM Agent` `MCP` `RAG` `근거 검증` `평가·측정` `Python` `FastAPI` `TypeScript` `Next.js`
 
