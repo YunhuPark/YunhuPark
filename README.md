@@ -13,7 +13,7 @@
 |---|---|---|---|
 | [**여행더치**](https://github.com/YunhuPark/smart-travel-calc) | 메모와 영수증 사진을 AI가 읽어 해외여행 지출을 정산하는 앱 | 개인 개발 · [Google Play 출시](https://play.google.com/store/apps/details?id=com.yunhu.traveldutch) · 환율 자동 변환 | Next.js · TypeScript · Gemini |
 | [**회부심**](https://busan-hoe-reports.busan-hoe-worker.workers.dev/) | 부산 횟집의 회 값에 상차림비·주차비까지 더한 예상 총액을 보여주는 서비스 | 팀 프로젝트 · 라이브 운영 중 · 모르는 금액은 0원으로 치지 않고 "미확인"으로 표시 | Cloudflare Workers · D1 · PWA |
-| [**Topic AI**](https://github.com/YunhuPark/topic-ai) | Notion·Slack·Drive·GitHub·GitLab을 한 번에 찾는 사내 검색 도우미 | 이스트소프트 OJT 팀 최종 결과물 · 사용자별 원본 권한 확인 · OpenAI↔Ollama 전환 | FastAPI · LangChain · Chroma · React |
+| [**Topic AI**](https://github.com/YunhuPark/topic-ai) | Notion·Slack·Drive·GitHub·GitLab을 한 번에 찾는 사내 검색 도우미 | 이스트소프트 OJT 팀 최종 결과물 · 사용자별 원본 권한 확인 · OpenAI↔Ollama 전환 | FastAPI · LangChain · SQLite · React |
 | [**DevOrch**](https://github.com/YunhuPark/devorch) | AI가 고친 코드를 리뷰·테스트·사람 승인 뒤에만 반영하는 MCP 서버 | 개인 개발 · 실제 결함 12개 중 5개 탐지, 한계까지 공개 | Python · MCP · Docker |
 | [**Tactile UI**](https://github.com/YunhuPark/tactile-ui) | AI가 만든 밋밋한 모바일 화면에 움직임과 손맛을 더하는 오픈소스 | 개인 개발 · [npm 배포](https://www.npmjs.com/package/tactile-ui) · 모션 49종 · [라이브 데모](https://tactile-ui-gules.vercel.app) | Flutter · React Native · Next.js |
 
@@ -72,7 +72,7 @@ flowchart LR
 ```mermaid
 flowchart LR
     UI["React (Vite)"] -->|fetch| API["FastAPI"]
-    API --> DB[("Chroma<br>로컬 벡터 DB")]
+    API --> DB[("SQLite<br>로컬 벡터 저장소")]
     API --> LLM["llm_backend<br>OpenAI 또는 Ollama"]
     subgraph 오프라인 배치 적재
         C["커넥터<br>Notion·Slack·Drive·GitHub·GitLab"] --> R["rag_pipeline.py"] --> DB
@@ -85,7 +85,7 @@ flowchart LR
 
 ## 기술
 
-- **AI** — LLM Agent · MCP · RAG(LangChain, Chroma) · 프롬프트·평가 설계 · Anthropic / OpenAI / Gemini / Ollama
+- **AI** — LLM Agent · MCP · RAG(LangChain) · 프롬프트·평가 설계 · Anthropic / OpenAI / Gemini / Ollama
 - **Backend** — Python · FastAPI · SQLite · Cloudflare Workers · OAuth · Docker · GitHub Actions
 - **Frontend** — TypeScript · React · Next.js · Three.js / WebGL · Flutter · React Native
 - **Data** — PyTorch · scikit-learn · statsmodels · PSM · DiD
