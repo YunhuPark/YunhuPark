@@ -1,29 +1,43 @@
 ## 박윤후 · Park Yunhu <sub><img src="./cat-v2.svg?v=2" width="67" /></sub>
 
-**AI Engineer (신입)** — LLM Agent · RAG · 검증/평가 · Backend  
+**AI Engineer (신입)** — 불확실한 AI 결과를 검증 가능한 시스템으로 바꿉니다  
 2027.02 졸업예정 · [Portfolio](https://park-yunhu-portfolio.vercel.app) · [byunhu35@gmail.com](mailto:byunhu35@gmail.com)
 
-`LLM Agent` `MCP` `RAG` `Fail-closed` `근거 검증` `평가·측정` `Python` `FastAPI` `TypeScript` `Next.js`
+`LLM Agent` `MCP` `RAG` `근거 검증` `평가·측정` `Python` `FastAPI` `TypeScript` `Next.js`
 
 ---
 
-## Selected Projects
+## 대표 프로젝트
 
-| 프로젝트 | 한 줄 | 핵심 근거 | 스택 |
+| 프로젝트 | 무엇을 하나요 | 핵심 근거 | 스택 |
 |---|---|---|---|
-| [**devorch**](https://github.com/YunhuPark/devorch) | AI 코딩 에이전트의 변경을 리뷰·테스트·사람 승인 후에만 반영하는 MCP 서버 | 개인 개발 · 커밋 100+ · CI 통과 · 실제 결함 12개 탐지율 측정(5/12), 한계 공개 | Python · MCP · Docker |
-| [**topic-ai**](https://github.com/YunhuPark/topic-ai) | Notion·Slack·Drive·GitHub·GitLab 통합 검색 RAG 어시스턴트 | 이스트소프트 OJT 팀 최종 결과물 · 핵심 검색 3일 구현 · OAuth 권한 필터 · OpenAI↔Ollama 전환 | FastAPI · LangChain · Chroma · React |
-| [**algo-pipeline**](https://github.com/YunhuPark/algo-pipeline) | 근거에 연결된 주장만 카드뉴스로 만들어 게시하는 LLM 에이전트 | 개인 개발 · 커밋 70+ · 규칙 검증 → 의미 비평 → 게시 · 자동 게시 기본 OFF · CI 통과 | Python · FastAPI · SQLite |
-| [**Medi-Matrix**](https://github.com/YunhuPark/Medi-Matrix) | 의료영상 + 생체신호로 전원 병원 후보를 탐색하는 의사결정 지원 | PhysioNet 2019 GRU, Test AUROC 0.7946 · 공개 데모 배포 · 커밋 100+ | PyTorch · FastAPI · React |
-| [**Medical Insight Lab**](https://github.com/YunhuPark/Medical_Insight_Lab) | 의료 유튜브 3,713개 영상으로 "공포 제목이 조회수를 높이는가" 인과 검증 | 단순 비교 → PSM(약 0.65배) → 고정효과 → DiD, 불확실한 구간까지 그대로 보고 | statsmodels · scikit-learn |
-| [**yt-growth-coach**](https://github.com/YunhuPark/yt-growth-coach) | 영상 편집 도우미(무음 컷·자동 프레임·자막) + 채널 성과 검증 대시보드 | Next.js 16 · Claude API · Whisper · FFmpeg · Docker · CI 통과 | Next.js · TypeScript |
+| [**여행더치**](https://github.com/YunhuPark/smart-travel-calc) | 메모와 영수증 사진을 AI가 읽어 해외여행 지출을 정산하는 앱 | 개인 개발 · [Google Play 출시](https://play.google.com/store/apps/details?id=com.yunhu.traveldutch) · 환율 자동 변환 | Next.js · TypeScript · Gemini |
+| [**회부심**](https://busan-hoe-reports.busan-hoe-worker.workers.dev/) | 부산 횟집의 회 값에 상차림비·주차비까지 더한 예상 총액을 보여주는 서비스 | 팀 프로젝트 · 라이브 운영 중 · 모르는 금액은 0원으로 치지 않고 "미확인"으로 표시 | Cloudflare Workers · D1 · PWA |
+| [**Topic AI**](https://github.com/YunhuPark/topic-ai) | Notion·Slack·Drive·GitHub·GitLab을 한 번에 찾는 사내 검색 도우미 | 이스트소프트 OJT 팀 최종 결과물 · 사용자별 원본 권한 확인 · OpenAI↔Ollama 전환 | FastAPI · LangChain · SQLite · React |
+| [**DevOrch**](https://github.com/YunhuPark/devorch) | AI가 고친 코드를 리뷰·테스트·사람 승인 뒤에만 반영하는 MCP 서버 | 개인 개발 · 실제 결함 12개 중 5개 탐지, 한계까지 공개 | Python · MCP · Docker |
+| [**Tactile UI**](https://github.com/YunhuPark/tactile-ui) | AI가 만든 밋밋한 모바일 화면에 움직임과 손맛을 더하는 오픈소스 | 개인 개발 · [npm 배포](https://www.npmjs.com/package/tactile-ui) · 모션 49종 · [라이브 데모](https://tactile-ui-gules.vercel.app) | Flutter · React Native · Next.js |
 
-**Also** · [golden-time](https://github.com/YunhuPark/golden-time) 실시간 응급실 검색 웹앱(배포, 커밋 380+) · [IMST-Mamba](https://github.com/YunhuPark/IMST-Mamba) 결측 상태 구분 패혈증 예측 모델(개인 연구)
+## 더 만든 것
+
+| 프로젝트 | 무엇을 하나요 | 핵심 근거 |
+|---|---|---|
+| [**Shorts Studio**](https://github.com/YunhuPark/shorts-studio) | 이야기 한 편을 그림·목소리·자막이 있는 세로 영상으로 만드는 제작 도구 | 장면마다 사람이 확인하고 고치는 대시보드 |
+| [**Algo Pipeline**](https://github.com/YunhuPark/algo-pipeline) | 출처와 이어진 주장만 카드뉴스로 만드는 자동화 도구 | 규칙 검증 → AI 검토 → 게시 · 자동 게시 기본 OFF |
+| [**Medi-Matrix**](https://github.com/YunhuPark/Medi-Matrix) | 의료영상과 생체신호로 필요한 자원을 정리해 병원 후보를 찾는 비임상 연구 프로토타입 | PhysioNet 2019 GRU, Test AUROC 0.7946 · [공개 데모](https://medi-matrix.vercel.app) |
+| [**Golden-Time**](https://github.com/YunhuPark/golden-time) | 지금 갈 수 있는 응급실을 가용 병상과 이동시간으로 찾는 웹앱 | E-Gen 실시간 병상 · [라이브](https://golden-time.vercel.app) |
+| [**K-OSS Directory**](https://github.com/YunhuPark/k-oss-directory) | 실무에 쓸 오픈소스를 라이선스·한국어 문서 기준으로 고르는 목록 | 저장소 1,300개 이상 · 매일 자동 갱신 · [라이브](https://k-oss-directory.pages.dev) |
+| [**ClipLab**](https://github.com/YunhuPark/yt-growth-coach) | 긴 영상에서 쇼츠 구간을 고르고 무음·군말을 자르는 편집 도우미 | 영상 자르기와 음성 인식은 내 컴퓨터에서 처리 · Whisper · FFmpeg |
+
+**데이터 분석·연구**
+
+- [**Medical Insight Lab**](https://github.com/YunhuPark/Medical_Insight_Lab) — 의료 유튜브 3,713개 영상으로 "공포 제목이 조회수를 높이는가"를 검증. 단순 비교 → PSM(약 0.65배) → 고정효과 → DiD
+- [**IMST-Mamba**](https://github.com/YunhuPark/IMST-Mamba) — 측정하지 않은 시간을 정보로 쓰는 패혈증 예측 모델. 전체에서는 Transformer보다 낮고, 오래 입원한 환자에서는 더 높았던 결과까지 공개
+- [**TOUR-GAP**](https://github.com/YunhuPark/tour-gap) — 강원 18개 시군의 숙박 수요와 실제 체류를 비교한 관광 진단. 2026 한국관광 데이터랩 활용 경진대회 출품
 
 <details>
 <summary><b>프로젝트 동작 구조 보기</b></summary>
 
-### devorch — 승인 없이는 반영되지 않는 통제 흐름
+### DevOrch — 승인 없이는 반영되지 않는 흐름
 
 ```mermaid
 flowchart LR
@@ -38,27 +52,27 @@ flowchart LR
     G --> H["서명된<br>감사 로그"]
 ```
 
-### algo-pipeline — 근거에 연결된 주장만 게시
+### Algo Pipeline — 근거에 연결된 주장만 게시
 
 ```mermaid
 flowchart LR
-    A["뉴스 수집"] --> B["Queue V2<br>출처 검증"]
-    B --> C["Claim<br>생성"]
-    C --> D["결정론<br>검증"]
-    D --> E["Semantic<br>Critic"]
-    E --> F["렌더링"]
+    A["뉴스 수집"] --> B["대기열<br>출처 검증"]
+    B --> C["주장<br>나누기"]
+    C --> D["규칙<br>검증"]
+    D --> E["AI<br>검토"]
+    E --> F["카드<br>제작"]
     F --> G["게시 시도<br>기록"]
-    G --> H["Instagram 게시<br>→ published"]
+    G --> H["Instagram<br>게시"]
     D -.->|근거 없음| X["차단"]
-    E -.->|비평 실패| X
+    E -.->|검토 실패| X
 ```
 
-### topic-ai — 사내 지식 통합 검색 RAG
+### Topic AI — 사내 지식 통합 검색
 
 ```mermaid
 flowchart LR
     UI["React (Vite)"] -->|fetch| API["FastAPI"]
-    API --> DB[("Chroma<br>로컬 벡터 DB")]
+    API --> DB[("SQLite<br>로컬 벡터 저장소")]
     API --> LLM["llm_backend<br>OpenAI 또는 Ollama"]
     subgraph 오프라인 배치 적재
         C["커넥터<br>Notion·Slack·Drive·GitHub·GitLab"] --> R["rag_pipeline.py"] --> DB
@@ -69,19 +83,11 @@ flowchart LR
 
 ---
 
-## GitHub Activity
+## 기술
 
-<p align="center">
-  <img width="49%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
-  <img width="24.5%" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
-  <img width="24.5%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
-</p>
-
-## Skills
-
-- **AI** — LLM Agent · MCP · RAG(LangChain, Chroma) · 프롬프트·평가 설계 · Anthropic / OpenAI / Gemini / Ollama
-- **Backend** — Python · FastAPI · SQLite · OAuth · Docker · GitHub Actions
-- **Frontend** — TypeScript · React · Next.js
+- **AI** — LLM Agent · MCP · RAG(LangChain) · 프롬프트·평가 설계 · Anthropic / OpenAI / Gemini / Ollama
+- **Backend** — Python · FastAPI · SQLite · Cloudflare Workers · OAuth · Docker · GitHub Actions
+- **Frontend** — TypeScript · React · Next.js · Three.js / WebGL · Flutter · React Native
 - **Data** — PyTorch · scikit-learn · statsmodels · PSM · DiD
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
@@ -94,6 +100,14 @@ flowchart LR
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
-## Principles
+## GitHub 활동
+
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
+  <img width="24.5%" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img width="24.5%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
+</p>
+
+## 원칙
 
 근거 없는 출력은 통과시키지 않는다 · 불확실하면 결론 대신 보류한다 · 수치와 한계를 함께 공개한다
