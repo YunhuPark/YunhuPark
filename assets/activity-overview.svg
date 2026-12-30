@@ -11,52 +11,57 @@
       .pct { fill: #1f2328; font-size: 13px; font-weight: 600; }
       .cat { fill: #57606a; font-size: 13px; font-weight: 400; }
     </style>
-    <clipPath id="ao-av-clip-1"><rect x="43.0" y="18.0" width="20" height="20" rx="4"/></clipPath>
-    <clipPath id="ao-av-clip-2"><rect x="214.0" y="18.0" width="20" height="20" rx="4"/></clipPath>
-    <clipPath id="ao-av-clip-3"><rect x="375.0" y="18.0" width="20" height="20" rx="4"/></clipPath>
-    <clipPath id="ao-av-clip-4"><rect x="503.0" y="18.0" width="20" height="20" rx="4"/></clipPath>
-    <clipPath id="ao-av-clip-5"><rect x="653.0" y="18.0" width="20" height="20" rx="4"/></clipPath>
   </defs>
 
   <!-- Header strip -->
   <path d="M0.75 12.75 A12 12 0 0 1 12.75 0.75 H827.25 A12 12 0 0 1 839.25 12.75 V56 H0.75 Z" fill="#f6f8fa"/>
 
-  <!-- Contributor logo chips -->
+  <!-- Project mini-icon logo chips (inline vector, no external images) -->
   <g id="ao-chips">
     <g>
-      <title>@LLM-Academy</title>
-      <rect x="36.0" y="11" width="159.0" height="34" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-      <image x="43.0" y="18.0" width="20" height="20" preserveAspectRatio="xMidYMid slice" clip-path="url(#ao-av-clip-1)" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAABsElEQVR42u1ZuW7DMAwla3VonDof06VAp355lwwd8jFGhqKRpbBLHTg+dNGSbUQMsgR+Zp5EPR7Cuq4JNmxPsHET/R8Q0AggMG9YavyAQEPS4ARBoDA6SY0XXeaSLvBdf0FDctLJ++ETSlGBJnX3zFL40R2QdJl4AVpDIDV+9Ay0n7EX2Cw1fvMqlAmsLg/4xGhfRdAzxkPwbAKtSmjSd+4QEBqS0fFMAgSn8/F/pWigCgQEihrDSnLxM+0ApxTg4mc5Axzj4rOMZgKZAPMQuxZl4UYxCSC8VR9QFq+Dep5rbSI7nY/GfoC9A2Wxh704RCEw3QfMSOBKGjSpKASupFKcAbQ0HZwEh4+nQo8qo/HmQjMQwM7XX/+5cyFf/9idjRIQ/Oof4yq9FDvAkcjjzoVC/Yv+nyhFZZXRWHOhEP9i+IAyRqktxrlzIV//In7LEbflyXlgdXkgNIC4cyH3Ypt1P2Avh0PnQq5e+nnklgdcddy2Oooa85bj8+RcyMWY9wN8DQmZvpnyiOf9QGqRtOeRLKOZQE5kXvX40jZDP7C0sfuBpY3dDywfRKvvB/zsD4KRJWFwqqTHAAAAAElFTkSuQmCC"/>
-      <rect x="43.0" y="18.0" width="20" height="20" rx="4" fill="none" stroke="#d0d7de" stroke-width="0.8" stroke-opacity="0.9"/>
-      <text x="70.0" y="32.79" font-size="13.5" font-weight="600" fill="#1f2328">@LLM-Academy</text>
+      <title>부산취업짝꿍 — LLM-Academy/llm-03-p2-team05</title>
+      <rect x="114.0" y="11" width="129.0" height="34" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <g transform="translate(121.0 18.0)">
+        <rect width="20" height="20" rx="5" fill="#0B6E75"/>
+        <g transform="translate(3.4375 3.4375) scale(0.546875)"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" fill="#ffffff"/><g fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round"><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></g></g>
+      </g>
+      <text x="148.0" y="32.79" font-size="13.5" font-weight="600" fill="#1f2328">부산취업짝꿍</text>
     </g>
     <g>
-      <title>@20240807-YR</title>
-      <rect x="207.0" y="11" width="149.0" height="34" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-      <image x="214.0" y="18.0" width="20" height="20" preserveAspectRatio="xMidYMid slice" clip-path="url(#ao-av-clip-2)" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAACEElEQVR42u1ZQU7DMBCcTVwJCgckqBC/4MJ/uPIfzn0QB8RDiuiBBpo0Xg5tkds6cdy1XaXKSlElVzPJeu3ZXZvm8zmjx6YOh1z+kOP/tPhDByh38GsHf1q82vdeVwXA3DhRWX4BEDXOXmq8+g8b5dBVgdnbK/SqAJBbwkm4e3rB6OoeXJcG0QnwugRA9gjoarEJ5SEBmFvXb2q8fQ9sHxuByxLjG1TIfHwtLT5Dz03JZqhtLBZe6oC5RvdUxKnhIfBSB7gqoMvFWsbMD0C+kT+Oihc6wJh9TEFEdoFghl4tAcoaPkSKDxSBVmrKouLD7AFJMSbFh1EhiYWt3nufBwYHepiJT92RiRwg3D4+Q40nYF0ZH8MAZeDVDz7fp+uE1FBNyvABIqDGE4yuH8D10tBsDZCCrr5buq0weHki0xW4Li0zqDdjcfFh9gCR8bsdpm4Nixg/yOjgQOw8QMbjq+Hp8bRzNsqM+vcLzLrxZfnlDYiUXaNPgKf9w13K1La7sJAwWNetCSY1Xtl0ujUBOhJNarx9D5BkW6XFn6MKSTumsNWmi9//fsBd7Ah7Yj9+7/sB55oUnv/78nveD7jDKzv/9+A/7n6gw/oUnf/783veD0g3cHj+CPcDXc6FwvEP5fTgQNp+IMAmDszv3Q+4TFrv+/J79gNuhZHV+/78zf3A0SVxx3o/EH+EfiB2v7BrfxFEwowQRHYYAAAAAElFTkSuQmCC"/>
-      <rect x="214.0" y="18.0" width="20" height="20" rx="4" fill="none" stroke="#d0d7de" stroke-width="0.8" stroke-opacity="0.9"/>
-      <text x="241.0" y="32.79" font-size="13.5" font-weight="600" fill="#1f2328">@20240807-YR</text>
+      <title>Amore CRM — 20240807-YR/Amore-Crm-Explainable-Agent</title>
+      <rect x="255.0" y="11" width="126.0" height="34" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <g transform="translate(262.0 18.0)">
+        <rect width="20" height="20" rx="5" fill="#3B3B6D"/>
+        <g fill="#ffffff"><rect x="4.9" y="10.6" width="2.8" height="4.6" rx="0.9" fill-opacity="0.72"/><rect x="8.6" y="8.2" width="2.8" height="7" rx="0.9" fill-opacity="0.88"/><rect x="12.3" y="5.4" width="2.8" height="9.8" rx="0.9"/></g>
+      </g>
+      <text x="289.0" y="32.79" font-size="13.5" font-weight="600" fill="#1f2328">Amore CRM</text>
     </g>
     <g>
-      <title>@Callijisu</title>
-      <rect x="368.0" y="11" width="116.0" height="34" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-      <image x="375.0" y="18.0" width="20" height="20" preserveAspectRatio="xMidYMid slice" clip-path="url(#ao-av-clip-3)" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAACF0lEQVR42u1aS1LCQBB9PQnIgqKwKC2Lhd5E9+y5gR7KI7j3AF7FjWsWEiKZSbuwQkE+M5nMJHxMp7JJ6G76+/IItFqtGGcsYf6CKRoy3O9avxBAQEJrIOVUe79r/TAffaRisCYNo2AAqsjjMfTDTDEggUjGeP18R6RiBCQK5SQQnu8XuL2aImG5M3RM/dIKrGW1AdZ06TH0S2cgO8sMmKRr/dIttH/aStf6AmcufQAnh8S0d6DBELqKrf8wg+eUU4yCAV4eFkg1SDIdjKFYeQ3GxX+Yj/BmONU6U6zALWbf1n+hhRKWRidtiq3/8Bh97jNBl7eFXNHT5vNNB96JD1R9oez5xVhyIgQkkEI0aldnPqALIFLxwS4v6++N2mItN0garmInPmCOhLCcP2E2nECy3BU8s79RP3j7+kCsthBEjQbciQ+YHQjMhhPcXV1jW0JY1jJGnP5VoJl9Rz5Qx0HCEluWBcaVQiBhCQFyst86H6Dckb8OR/uXjwM+JJ9dnxlvPYCyPW+DE63ygTr9X7bn6+JEkyGm/d9GGYxV8q19HtcBmXHPM2E5fyzghI1MB2OEexvMmg/oAjDt+SqcsBFnPlAVQJ09X4UTLm3kjQ/U3fNVONHjQM8Hej7Q84GeD/R84F/iQB/AySGxKx+wmZGT4QO65/XDBeHfPuX/7BFS4FRS0/sD3/a98AGbNvJtv/P3A77t/wKmZ+pjJEQO8gAAAABJRU5ErkJggg=="/>
-      <rect x="375.0" y="18.0" width="20" height="20" rx="4" fill="none" stroke="#d0d7de" stroke-width="0.8" stroke-opacity="0.9"/>
-      <text x="402.0" y="32.79" font-size="13.5" font-weight="600" fill="#1f2328">@Callijisu</text>
+      <title>청년정책 — Callijisu/youth-policy-recommender</title>
+      <rect x="393.0" y="11" width="102.0" height="34" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <g transform="translate(400.0 18.0)">
+        <rect width="20" height="20" rx="5" fill="#2563EB"/>
+        <g transform="translate(2.2 2.0) scale(0.655)"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" fill="#ffffff" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+      </g>
+      <text x="427.0" y="32.79" font-size="13.5" font-weight="600" fill="#1f2328">청년정책</text>
     </g>
     <g>
-      <title>@ayj9665-wq</title>
-      <rect x="496.0" y="11" width="138.0" height="34" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-      <image x="503.0" y="18.0" width="20" height="20" preserveAspectRatio="xMidYMid slice" clip-path="url(#ao-av-clip-4)" href="data:image/png;base64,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"/>
-      <rect x="503.0" y="18.0" width="20" height="20" rx="4" fill="none" stroke="#d0d7de" stroke-width="0.8" stroke-opacity="0.9"/>
-      <text x="530.0" y="32.79" font-size="13.5" font-weight="600" fill="#1f2328">@ayj9665-wq</text>
+      <title>침수 대피 — ayj9665-wq/EST_Mareungil_21</title>
+      <rect x="507.0" y="11" width="106.0" height="34" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <g transform="translate(514.0 18.0)">
+        <rect width="20" height="20" rx="5" fill="#0284C7"/>
+        <path d="M10 3.9C10 3.9 5.4 9.2 5.4 12.3a4.6 4.6 0 0 0 9.2 0C14.6 9.2 10 3.9 10 3.9Z" fill="#ffffff"/><path d="M7.7 12.5a2.3 2.3 0 0 0 2.3 2.3" fill="none" stroke="#0284C7" stroke-width="1.3" stroke-linecap="round"/>
+      </g>
+      <text x="541.0" y="32.79" font-size="13.5" font-weight="600" fill="#1f2328">침수 대피</text>
     </g>
     <g>
-      <title>@fugus14-droid</title>
-      <rect x="646.0" y="11" width="158.0" height="34" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-      <image x="653.0" y="18.0" width="20" height="20" preserveAspectRatio="xMidYMid slice" clip-path="url(#ao-av-clip-5)" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAB6klEQVR42u1asU7DMBB9F0IlWtSWD2FgYISBjQ9mYmFnYOBHOiCRxo6PgQTSNI7tOFcU4ZOyNDmdX3z3nl9U2u12jBlHhplHApAAJAAJQALwvwHkwYhJdkGGhQEUCgDLnT7OcwKRAICMgKJkPL2WKJTMThCAx9sFtiuCruAFZNQOFCWLAWA+wQw0lwSARKMJwF/rgK23pfr+aA5aM9bHQl2dyH15PqP6Xl3EhoUjBpUAlDXLadP/bFcn8hCeJ2bcXy+wXhKq6nA1GQF7xXh+U9irfpolAA83C2wG8l/eSyhd3yK3TuQhPJ8BWC8JV5fHQvP9Atzis3HkKw18lvYXwOwxA7Z+JwDaALpC7wK0cfe4K58c9aOFjJoZ6AzZ0FxMmZ90YPZ+wMbTvjoRm+8EQK0rhKd9dGKK/KPf2t9GmYGPgnuPtL88rew8zYw7h06MzW8eX13QwU7l3e3drmjA0AzztI9OjM1vojKOFtKm/zzgy9OxPG/Lb79k5wzAkngKnrflJx1IfmAOfsC7x0fojM0P/OiArx8I5ekDsxOrM5J+wMbTU+qMqB+w8fTUOiPmB4I+XkXoTNKBBEBayFw8LS5kgfW9/YAPz8fGmPrU/bPHmaOpKiO7A6H1vf2AL8/HRmh9bz9wqgit/wX7zDiyBZJrygAAAABJRU5ErkJggg=="/>
-      <rect x="653.0" y="18.0" width="20" height="20" rx="4" fill="none" stroke="#d0d7de" stroke-width="0.8" stroke-opacity="0.9"/>
-      <text x="680.0" y="32.79" font-size="13.5" font-weight="600" fill="#1f2328">@fugus14-droid</text>
+      <title>LeafLog — fugus14-droid/LeafLogStudio</title>
+      <rect x="625.0" y="11" width="101.0" height="34" rx="6" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+      <g transform="translate(632.0 18.0)">
+        <rect width="20" height="20" rx="5" fill="#15803D"/>
+        <g transform="translate(2.15 3.15) scale(0.62)"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" fill="#ffffff" stroke="#ffffff" stroke-width="1.0" stroke-linejoin="round"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" fill="none" stroke="#15803D" stroke-width="2.4" stroke-linecap="round"/></g>
+      </g>
+      <text x="659.0" y="32.79" font-size="13.5" font-weight="600" fill="#1f2328">LeafLog</text>
     </g>
   </g>
   <line x1="0.75" y1="56" x2="839.25" y2="56" stroke="#d0d7de" stroke-width="1"/>
