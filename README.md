@@ -110,6 +110,24 @@ flowchart LR
   <img width="24.5%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
 </p>
 
+### Activity overview
+
+![Activity Overview](./assets/activity-overview.svg)
+
+### 기여한 프로젝트
+
+다른 분이 연 저장소에 커밋하거나 PR을 보낸 기록이다. 숫자는 2026-12-30 GitHub 기준이다.
+
+| 저장소 | 무엇을 하나요 | 나의 기여 | 언어 |
+|---|---|---|---|
+| [**LLM-Academy/llm-03-p2-team05**](https://github.com/LLM-Academy/llm-03-p2-team05) | 부산취업짝꿍 — 유학생이 모국어로 경험을 말하면 맞는 부산 공고를 찾고, 그 공고에 맞는 한국어 지원 서류를 근거와 함께 만들어 주는 AI 에이전트 | 저장소 최다 커밋 35건 · 머지된 PR 30건 | JavaScript |
+| [**20240807-YR/Amore-Crm-Explainable-Agent**](https://github.com/20240807-YR/Amore-Crm-Explainable-Agent) | 아모레퍼시픽 CRM 추천 결과를 결정적 파이프라인으로 계산하고, LLM은 그 결과를 해석·설명만 하는 에이전트 | 커밋 3건 | Python |
+| [**Callijisu/youth-policy-recommender**](https://github.com/Callijisu/youth-policy-recommender) | 나이·지역·소득·고용 상태에 맞는 청년 정책자금을 5개 에이전트가 협업해 추천하고 GPT-4가 설명하는 시스템 | 저장소 최다 커밋 5건 · 데이터 자동 갱신·마감 정책 필터·17개 지역 추가 | Python |
+| [**ayj9665-wq/EST_Mareungil_21**](https://github.com/ayj9665-wq/EST_Mareungil_21) | 침수 상황에서 지금 위험한지, 지금 무엇을 해야 하는지 한 화면에 보여 주는 모바일 웹 MVP | 커밋 9건 · 머지된 PR 2건 (대피 경로·우회 판정) | Python |
+| [**fugus14-droid/LeafLogStudio**](https://github.com/fugus14-droid/LeafLogStudio) | 잎 병해를 사진으로 기록하고 시간순으로 비교하는 Flutter 웹 앱과 FastAPI 백엔드 | 저장소 최다 커밋 9건 · 머지된 PR 2건 (화면 개편·모델 교체) | JavaScript |
+
+언어는 GitHub이 집계한 저장소 대표 언어 기준이다(LeafLogStudio는 Flutter 웹 빌드 결과물이 잡혀 JavaScript로 집계된다).
+
 ## 원칙
 
 근거 없는 출력은 통과시키지 않는다 · 불확실하면 결론 대신 보류한다 · 수치와 한계를 함께 공개한다
