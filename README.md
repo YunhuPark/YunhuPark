@@ -36,55 +36,6 @@ LLM Agent·RAG부터 실제 서비스 배포까지 직접 만듭니다. 모델�
 - [**IMST-Mamba**](https://github.com/YunhuPark/IMST-Mamba) — 측정하지 않은 시간을 정보로 쓰는 패혈증 예측 모델. 전체에서는 Transformer보다 낮고, 오래 입원한 환자에서는 더 높았던 결과까지 공개
 - [**TOUR-GAP**](https://github.com/YunhuPark/tour-gap) — 강원 18개 시군의 숙박 수요와 실제 체류를 비교한 관광 진단. 2026 한국관광 데이터랩 활용 경진대회 출품
 
-<details>
-<summary><b>프로젝트 동작 구조 보기</b></summary>
-
-### DevOrch — 승인 없이는 반영되지 않는 흐름
-
-```mermaid
-flowchart LR
-    A["작업 분석<br>위험도"] --> B["구현<br>(커밋 금지)"]
-    B --> C["독립 리뷰"]
-    C -->|NOT_READY| B
-    C -->|READY| D["테스트<br>(임시 worktree)"]
-    D --> E{"사람 승인<br>필요?"}
-    E -->|LOW·MEDIUM| G["새 브랜치<br>커밋"]
-    E -->|HIGH·CRITICAL| F["devorch<br>approve"]
-    F --> G
-    G --> H["서명된<br>감사 로그"]
-```
-
-### Algo Pipeline — 근거에 연결된 주장만 게시
-
-```mermaid
-flowchart LR
-    A["뉴스 수집"] --> B["대기열<br>출처 검증"]
-    B --> C["주장<br>나누기"]
-    C --> D["규칙<br>검증"]
-    D --> E["AI<br>검토"]
-    E --> F["카드<br>제작"]
-    F --> G["게시 시도<br>기록"]
-    G --> H["Instagram<br>게시"]
-    D -.->|근거 없음| X["차단"]
-    E -.->|검토 실패| X
-```
-
-### Topic AI — 사내 지식 통합 검색
-
-```mermaid
-flowchart LR
-    UI["React (Vite)"] -->|fetch| API["FastAPI"]
-    API --> DB[("SQLite<br>로컬 벡터 저장소")]
-    API --> LLM["llm_backend<br>OpenAI 또는 Ollama"]
-    subgraph 오프라인 배치 적재
-        C["커넥터<br>Notion·Slack·Drive·GitHub·GitLab"] --> R["rag_pipeline.py"] --> DB
-    end
-```
-
-</details>
-
----
-
 ## 기술
 
 - **AI** — LLM Agent · MCP · RAG(LangChain) · 프롬프트·평가 설계 · Anthropic / OpenAI / Gemini / Ollama
@@ -113,9 +64,9 @@ flowchart LR
 ### Activity overview
 
 <p align="center">
-  <a href="https://github.com/LLM-Academy/llm-03-p2-team05/commits?author=YunhuPark" title="부산취업짝꿍 — YunhuPark 커밋 보기"><img src="./assets/chips/busan-job-buddy.svg" alt="부산취업짝꿍 — YunhuPark 커밋 보기" width="129" height="34" /></a>
-  <a href="https://github.com/20240807-YR/Amore-Crm-Explainable-Agent/commits?author=YunhuPark" title="Amore CRM — YunhuPark 커밋 보기"><img src="./assets/chips/amore-crm.svg" alt="Amore CRM — YunhuPark 커밋 보기" width="126" height="34" /></a>
-  <a href="https://github.com/Callijisu/youth-policy-recommender/commits?author=YunhuPark" title="청년정책 — YunhuPark 커밋 보기"><img src="./assets/chips/youth-policy.svg" alt="청년정책 — YunhuPark 커밋 보기" width="102" height="34" /></a>
-  <a href="https://github.com/ayj9665-wq/EST_Mareungil_21/commits?author=YunhuPark" title="침수 대피 — YunhuPark 커밋 보기"><img src="./assets/chips/flood-evac.svg" alt="침수 대피 — YunhuPark 커밋 보기" width="106" height="34" /></a>
-  <a href="https://github.com/fugus14-droid/LeafLogStudio/commits?author=YunhuPark" title="LeafLog — YunhuPark 커밋 보기"><img src="./assets/chips/leaflog.svg" alt="LeafLog — YunhuPark 커밋 보기" width="101" height="34" /></a>
+  <a href="https://github.com/LLM-Academy/llm-03-p2-team05" title="부산취업짝꿍 — 저장소 보기"><img src="./assets/chips/busan-job-buddy.svg" alt="부산취업짝꿍 — 저장소 보기" width="129" height="34" /></a>
+  <a href="https://github.com/20240807-YR/Amore-Crm-Explainable-Agent" title="Amore CRM — 저장소 보기"><img src="./assets/chips/amore-crm.svg" alt="Amore CRM — 저장소 보기" width="126" height="34" /></a>
+  <a href="https://github.com/Callijisu/youth-policy-recommender" title="청년정책 — 저장소 보기"><img src="./assets/chips/youth-policy.svg" alt="청년정책 — 저장소 보기" width="102" height="34" /></a>
+  <a href="https://github.com/ayj9665-wq/EST_Mareungil_21" title="침수 대피 — 저장소 보기"><img src="./assets/chips/flood-evac.svg" alt="침수 대피 — 저장소 보기" width="106" height="34" /></a>
+  <a href="https://github.com/fugus14-droid/LeafLogStudio" title="LeafLog — 저장소 보기"><img src="./assets/chips/leaflog.svg" alt="LeafLog — 저장소 보기" width="101" height="34" /></a>
 </p>
