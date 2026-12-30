@@ -112,7 +112,19 @@ flowchart LR
 
 ### Activity overview
 
+<p align="center">
+  <a href="https://github.com/LLM-Academy/llm-03-p2-team05/commits?author=YunhuPark" title="부산취업짝꿍 — YunhuPark 커밋 보기"><img src="./assets/chips/busan-job-buddy.svg" alt="부산취업짝꿍 — YunhuPark 커밋 보기" width="129" height="34" /></a>
+  <a href="https://github.com/20240807-YR/Amore-Crm-Explainable-Agent/commits?author=YunhuPark" title="Amore CRM — YunhuPark 커밋 보기"><img src="./assets/chips/amore-crm.svg" alt="Amore CRM — YunhuPark 커밋 보기" width="126" height="34" /></a>
+  <a href="https://github.com/Callijisu/youth-policy-recommender/commits?author=YunhuPark" title="청년정책 — YunhuPark 커밋 보기"><img src="./assets/chips/youth-policy.svg" alt="청년정책 — YunhuPark 커밋 보기" width="102" height="34" /></a>
+  <a href="https://github.com/ayj9665-wq/EST_Mareungil_21/commits?author=YunhuPark" title="침수 대피 — YunhuPark 커밋 보기"><img src="./assets/chips/flood-evac.svg" alt="침수 대피 — YunhuPark 커밋 보기" width="106" height="34" /></a>
+  <a href="https://github.com/fugus14-droid/LeafLogStudio/commits?author=YunhuPark" title="LeafLog — YunhuPark 커밋 보기"><img src="./assets/chips/leaflog.svg" alt="LeafLog — YunhuPark 커밋 보기" width="101" height="34" /></a>
+</p>
+
 ![Activity Overview](./assets/activity-overview.svg)
+
+<p align="center">
+  <a href="https://yunhu-github-activity.pages.dev/"><b>프로젝트별 기여 레이더 직접 눌러보기 ↗</b></a>
+</p>
 
 ## 원칙
 
