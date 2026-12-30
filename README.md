@@ -119,9 +119,3 @@ flowchart LR
   <a href="https://github.com/ayj9665-wq/EST_Mareungil_21/commits?author=YunhuPark" title="침수 대피 — YunhuPark 커밋 보기"><img src="./assets/chips/flood-evac.svg" alt="침수 대피 — YunhuPark 커밋 보기" width="106" height="34" /></a>
   <a href="https://github.com/fugus14-droid/LeafLogStudio/commits?author=YunhuPark" title="LeafLog — YunhuPark 커밋 보기"><img src="./assets/chips/leaflog.svg" alt="LeafLog — YunhuPark 커밋 보기" width="101" height="34" /></a>
 </p>
-
-![Activity Overview](./assets/activity-overview.svg)
-
-<p align="center">
-  <a href="https://yunhu-github-activity.pages.dev/"><b>프로젝트별 기여 레이더 직접 눌러보기 ↗</b></a>
-</p>
