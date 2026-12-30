@@ -125,7 +125,3 @@ flowchart LR
 <p align="center">
   <a href="https://yunhu-github-activity.pages.dev/"><b>프로젝트별 기여 레이더 직접 눌러보기 ↗</b></a>
 </p>
-
-## 원칙
-
-근거 없는 출력은 통과시키지 않는다 · 불확실하면 결론 대신 보류한다 · 수치와 한계를 함께 공개한다
